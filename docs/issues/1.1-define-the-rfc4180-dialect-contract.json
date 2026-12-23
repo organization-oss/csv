@@ -1,0 +1,19 @@
+{
+  "rank": "1.1",
+  "title": "Define the RFC 4180 dialect contract",
+  "context": "The repository documents default CSV behavior but has no shared contract for encoding, line terminators, quoting, or headers.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Document and validate the default CSV dialect.",
+    "expected_outcome": "Every fixture is checked against one explicit dialect definition.",
+    "acceptance_criteria": [
+      "Defaults cover delimiter, quoting, escaping, line terminators, BOM handling, and header row",
+      "Validation fails when a fixture violates the dialect",
+      "Contract is documented in docs/contracts.md"
+    ]
+  },
+  "attempts": []
+}

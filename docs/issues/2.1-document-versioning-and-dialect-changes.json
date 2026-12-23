@@ -1,0 +1,19 @@
+{
+  "rank": "2.1",
+  "title": "Document versioning and dialect changes",
+  "context": "CSV dialect changes can silently corrupt downstream imports if not versioned.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Clarify what counts as a breaking fixture or dialect change.",
+    "expected_outcome": "Contributors know when to bump the package version and preserve old fixtures.",
+    "acceptance_criteria": [
+      "Breaking and additive changes are distinguished",
+      "Deprecation expectations are documented",
+      "Release notes template points to the policy"
+    ]
+  },
+  "attempts": []
+}

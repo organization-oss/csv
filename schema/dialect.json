@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "name": "rfc4180",
+  "delimiter": ",",
+  "quotechar": "\"",
+  "doublequote": true,
+  "lineterminator": "\r\n",
+  "encoding": "utf-8",
+  "header": true,
+  "allow_bom": true
+}

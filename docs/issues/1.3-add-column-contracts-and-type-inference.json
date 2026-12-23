@@ -1,0 +1,19 @@
+{
+  "rank": "1.3",
+  "title": "Add column contracts and type-inference guidance",
+  "context": "The dataset has headers but no documented way to describe column names, nullability, or typed values.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Define optional column metadata and safe type-inference rules.",
+    "expected_outcome": "Consumers can validate a CSV against a declared tabular contract.",
+    "acceptance_criteria": [
+      "Column names, order, and nullability are representable",
+      "Validation rejects missing or reordered columns when a contract is supplied",
+      "Guidance documents when not to infer types"
+    ]
+  },
+  "attempts": []
+}

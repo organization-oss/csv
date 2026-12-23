@@ -1,0 +1,19 @@
+{
+  "rank": "1.4",
+  "title": "Add streaming and large-file guidance",
+  "context": "CSV ingestion is often unbounded; loading whole files into memory is a common failure mode.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Document and test row-streaming expectations.",
+    "expected_outcome": "Consumers know how to validate large CSV inputs without loading them fully.",
+    "acceptance_criteria": [
+      "Guidance covers row iteration, encoding errors, and header validation",
+      "A small validation example avoids reading the whole file into memory",
+      "Limits and failure modes are documented"
+    ]
+  },
+  "attempts": []
+}

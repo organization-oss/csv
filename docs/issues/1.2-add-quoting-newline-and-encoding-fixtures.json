@@ -1,0 +1,19 @@
+{
+  "rank": "1.2",
+  "title": "Add quoting, newline, and encoding fixtures",
+  "context": "CSV bugs cluster around quoted delimiters, embedded newlines, doubled quotes, CRLF, and UTF-8 input.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Expand the public fixture set to cover common parser traps.",
+    "expected_outcome": "Parsers can verify round-trip behavior against representative fixtures.",
+    "acceptance_criteria": [
+      "Fixtures cover commas and newlines inside quoted fields",
+      "Fixtures cover doubled quotes, CRLF, and UTF-8 text",
+      "All fixtures validate in CI"
+    ]
+  },
+  "attempts": []
+}

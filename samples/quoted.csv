@@ -1,0 +1,5 @@
+id,text,value
+1,"comma, inside quotes",10
+2,"quote ""inside"" text",20
+3,"line
+break inside",30
